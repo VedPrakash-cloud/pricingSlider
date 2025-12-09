@@ -1,0 +1,227 @@
+body {
+    background: url("./images/bg-pattern.svg");
+    background-repeat: no-repeat;
+    font-family: 'Manrope';
+}
+
+.container {
+    display: grid;
+    justify-content: center;
+    margin-bottom: 1em;
+}
+
+.header {
+    background: url("./images/pattern-circles.svg");
+    background-repeat: no-repeat;
+    padding: 1em 0;
+    background-position: center;
+    text-align: center;
+    margin-bottom: 2em;
+}
+
+.simple {
+    color: hsl(227, 35%, 25%);
+    font-family: 'Manrope';
+    font-weight: 900;
+}
+
+.sign {
+    font-family: 'Manrope';
+    position: relative;
+    bottom: .5em;
+    opacity: 35%;
+    font-weight: 700;
+}
+
+.second-box {
+    background-color: white;
+    border-radius: 1em;
+    width: 30rem;
+    padding: 2em;
+    margin: auto;
+    box-shadow: 1em 1em 1em whitesmoke;
+}
+
+.packages {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: hsl(225, 20%, 60%);
+    font-weight: 700;
+    margin-bottom: 4em;
+}
+
+.page-cost {
+    color: hsl(227, 35%, 25%);
+    font-size: 2.5rem;
+}
+
+.no-style {
+    color: hsl(225, 20%, 60%);
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: .5em;
+}
+
+.offer-box {
+    border-top: 1px solid hsl(225, 20%, 60%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.offer {
+    display: flex;
+    gap: .5em;
+    color: hsl(225, 20%, 60%);
+    font-size: .8em;
+    font-weight: 700;
+}
+
+.offer img {
+    object-fit: contain;
+}
+
+.start button {
+    font-weight: 600;
+    padding: 1em 4em;
+    color: hsl(226, 100%, 87%);
+    background: hsl(227, 35%, 25%);
+    border-radius: 2em;
+    cursor: pointer;
+    border: none;
+}
+
+.billing {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pill {
+    margin: 0 1em;
+    width: max-content;
+    background-color: hsl(14, 92%, 95%);
+    color: hsl(15, 100%, 70%);
+    padding: .5em 1em;
+    font-weight: 900;
+    font-size: x-small;
+    border-radius: 2em;
+}
+
+.hidden {
+    visibility: hidden;
+}
+
+.toggle {
+    margin: 0 1em;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 28px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slide {
+    width: 100%;
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: hsl(223, 50%, 87%);
+    border-radius: 28px;
+    transition: 0.4s;
+}
+
+.slide::before {
+    position: absolute;
+    content: "";
+    height: 22px;
+    width: 22px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+
+input:checked+.slide {
+    background-color: hsl(174, 86%, 45%);
+}
+
+input:checked+.slide:before {
+    transform: translateX(22px);
+}
+
+
+.slider {
+    width: 100%;
+    height: 10px;
+    background: hsl(224, 65%, 95%);
+    border-radius: 10px;
+    outline: none;
+    appearance: none;
+    transition: 0.3s ease;
+}
+
+.slider::-webkit-slider-thumb {
+    width: 42px;
+    height: 42px;
+    appearance: none;
+    background: url('./images/icon-slider.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 2rem;
+    background-color: hsl(174, 86%, 45%);
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0px 0px 25px hsl(174, 86%, 45%);
+    border: none;
+    transition: 0.2 ease;
+}
+
+.slider-container {
+    position: absolute;
+    top: 20em;
+    width:37cqmax;
+}
+
+
+
+@media(max-width:768px) {
+    .offer-box {
+        display: grid;
+        justify-content: center;
+        gap: 2em;
+    }
+
+    .offers {
+        margin-top: 2em;
+    }
+
+    .packages {
+        display: grid;
+        justify-content: center;
+        text-align: center;
+        gap: 5em;
+        margin-bottom: 0;
+    }
+
+    .slider-container {
+        position: absolute;
+        top: 15em;
+        margin-top: 3em;
+        width: 30em;
+    }
+}
